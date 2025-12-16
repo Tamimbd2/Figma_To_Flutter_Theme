@@ -4,6 +4,8 @@ Figma to Flutter Theme is an open-source **Figma plugin** that helps Flutter dev
 
 It extracts **colors, typography, spacing, and theme configuration** from your designs and converts them into Flutter-friendly code that is ready to copy and use.
 
+Plugin: https://www.figma.com/community/plugin/1582694586967057558
+
 ---
 
 ## ✨ Features
@@ -85,3 +87,4 @@ If you have feedback, questions, or ideas:
 
 📄 License
 This project is open-source and licensed under the MIT License.
+
