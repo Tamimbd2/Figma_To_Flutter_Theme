@@ -1,0 +1,22 @@
+{
+  "name": "figma-flutter-plugin",
+  "version": "1.0.0",
+  "description": "Figma plugin to generate Flutter code",
+  "main": "code.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json -w"
+  },
+  "keywords": [
+    "figma",
+    "plugin",
+    "flutter",
+    "dart"
+  ],
+  "author": "Habib Islam",
+  "license": "ISC",
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.106.0",
+    "typescript": "^5.7.2"
+  }
+}
